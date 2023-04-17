@@ -1,2 +1,0 @@
-### By checking the diagram and codes we'll find out the relationships between all these classes.
-### lets with Airport. Airport has one composition named Staff and two aggregations named Airline and ### PhoneNumber.
